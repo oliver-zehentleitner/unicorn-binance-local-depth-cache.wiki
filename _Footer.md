@@ -1,0 +1,2 @@
+[UNICORN Binance Local Depth Cache](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-local-depth-cache) and all other tools of the [UNICORN Binance Suite](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-local-depth-cache/blob/master/CONTRIBUTING.md).
