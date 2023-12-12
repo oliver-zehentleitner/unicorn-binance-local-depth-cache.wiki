@@ -5,6 +5,6 @@ The chose able update_intervals are different on the endpoints:
 ## Futures 
   - 500, 250, and 100 ms 
   - Source: https://binance-docs.github.io/apidocs/futures/en/#diff-book-depth-streams
-## [COIN-M Futures](https://developers.binance.com/docs/derivatives/coin-margined-futures/websocket-market-streams/Diff-Book-Depth-Streams#)
+## COIN-M Futures
   - 250ms or 500ms or 100ms
   - Source: https://developers.binance.com/docs/derivatives/coin-margined-futures/websocket-market-streams/Diff-Book-Depth-Streams
