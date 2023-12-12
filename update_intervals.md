@@ -1,10 +1,13 @@
-The chose able update_intervals are different on the endpoints:
+The selectable update intervals are different for each endpoint:
+
 ## Spot 
-  - 1000 and 100 ms 
-  - Source: https://developers.binance.com/docs/binance-api/spot-detail/web-socket-streams#diff-depth-stream
-## Futures 
-  - 500, 250, and 100 ms 
-  - Source: https://binance-docs.github.io/apidocs/futures/en/#diff-book-depth-streams
+  - 1000ms or 100ms
+  - Source: https://developers.binance.com/docs/binance-trading-api/spot#diff-depth-stream
+
+## USDⓈ-M Futures
+  - 250ms, 500ms, 100ms
+  - Source: https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/Diff-Book-Depth-Streams
+
 ## COIN-M Futures
   - 250ms or 500ms or 100ms
   - Source: https://developers.binance.com/docs/derivatives/coin-margined-futures/websocket-market-streams/Diff-Book-Depth-Streams
