@@ -9,4 +9,4 @@ Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-local-dept
 5. GitHub Actions:
 - https://github.com/oliver-zehentleitner/unicorn-binance-local-depth-cache/actions/workflows/build_wheels.yml
 - https://github.com/oliver-zehentleitner/unicorn-binance-local-depth-cache/actions/workflows/build_conda.yml
-6. Add ".dev"
+6. Add ".dev" in manager.py
